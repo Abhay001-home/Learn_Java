@@ -1,4 +1,4 @@
-public class accessModifier2 {
+public class AccessModifier2 {
      public static void main(String[] args) {
 
           // Creating an object 'myAcc' from the BankAccount blueprint
