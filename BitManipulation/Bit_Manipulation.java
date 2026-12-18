@@ -103,11 +103,24 @@ public class Bit_Manipulation {
      // Bug/edge case: returns "it is a term" for n = 0 because 0 & -1 == 0, and for
      // negative powers of two if n < 0.
      static boolean ispowerOfTwo(int n) {
-          if ((n & (n - 1)) != 0) {
+          // Method 1: Using Bits
+          // if ((n & (n - 1)) != 0) {
+          //      return false;
+          // } else {
+          //      return true;
+          // }
+
+          // Method 2: Using arithmetic operations
+          // LeetCode - 231
+          if (n <= 0) {
                return false;
-          } else {
-               return true;
           }
+
+          while (n % 2 == 0) {
+               n /= 2;
+          }
+
+          return n == 1;
      }
 
      static int countSetBits(int n) {
